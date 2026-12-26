@@ -11,7 +11,7 @@ import torch.nn as nn
 from PIL import Image, ImageOps
 from torchvision.transforms import functional as TF
 
-MODEL_PATH = Path(__file__).parent / "trained_model.pt"
+MODEL_PATH = Path(__file__).parent / "trained_model (1).pt"
 
 
 # ---------------------------------------------------- model (same as in dcgan.ipynb)
