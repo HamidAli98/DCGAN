@@ -1,0 +1,8 @@
+# Needed by app.py (the website), dcgan.ipynb and dcgan.py
+torch>=2.1
+torchvision>=0.16
+pillow
+matplotlib
+streamlit
+
+# To run the notebook on your own computer, also install: notebook
